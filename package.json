@@ -27,6 +27,6 @@
     "express-session": "^1.15.6",
     "nodemon": "^1.18.9",
     "sequelize": "^4.42.0",
-    "sqlite3": "^4.0.4"
+    "sqlite3": "^4.2.0"
   }
 }
